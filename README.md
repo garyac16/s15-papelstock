@@ -3,20 +3,20 @@
 
 ---
 
-## 👥 Integrantes del Equipo
+## Integrantes del Equipo
 * Integrante 1 (Gary Arroyo)
 * Integrante 2 (Gabriel Merchan)
 
 ---
 
-## 📁 Estructura del Repositorio
+## Estructura del Repositorio
 * `/docs`: Documento de Especificación de Requisitos de Software (SRS en Word).
 * `/uml`: Diagramas UML de Casos de Uso y Diagrama de Clases.
 * `/prototipo`: Capturas de pantalla del prototipo y enlaces interactivos de Figma.
 
 ---
 
-## 📌 Matriz de Trazabilidad de Requisitos
+## Matriz de Trazabilidad de Requisitos
 
 | ID Requisito | Descripción | Diagrama UML | Pantalla Prototipo (Figma) |
 | :--- | :--- | :--- | :--- |
@@ -26,6 +26,6 @@
 
 ---
 
-## 🎨 Prototipo Interactivo
+## Prototipo Interactivo
 Puedes acceder al prototipo interactivo en Figma a través del siguiente enlace:
 [Enlace al Prototipo en Figma](https://www.figma.com/design/Cvpg3g24kTcpXcdHxpLgsA/PapelStock?node-id=0-1&t=goGa5GnphbW3qWa-1)
