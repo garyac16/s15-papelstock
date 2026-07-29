@@ -6,6 +6,9 @@
 ## Integrantes del Equipo
 * Integrante 1 (Gary Arroyo)
 * Integrante 2 (Gabriel Merchan)
+* Integrante 3 (Ana Vera)
+* Integrante 4 (Niurka Vera)
+* Integrante 5 (Mayra Benavides)
 
 ---
 
